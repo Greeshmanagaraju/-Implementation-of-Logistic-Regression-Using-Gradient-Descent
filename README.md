@@ -31,6 +31,8 @@ To write a Python program to implement Logistic Regression using the Gradient De
 # Program to implement Logistic Regression
 # using Gradient Descent for predicting
 # the placement status of a student.
+Developed by: GREESHMA NAGARAJU
+RegisterNumber: 212225040102
 
 
 import numpy as np
